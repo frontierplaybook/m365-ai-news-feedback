@@ -1,0 +1,48 @@
+name: Suggest a news source
+description: Suggest a blog, YouTube channel, roadmap feed or Microsoft leader on LinkedIn for M365 AI News.
+title: "Source suggestion: "
+labels: ["source-suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a source for [M365 AI News](https://frontierplaybook.github.io/m365-ai-news/)!
+        New sources are reviewed before being added.
+
+        _M365 AI News is compiled automatically by AI, not monitored by a human, and is not an official Microsoft resource._
+  - type: input
+    id: source-name
+    attributes:
+      label: Source name
+      description: The name of the blog, channel, feed, or the leader's full name.
+      placeholder: e.g. Microsoft 365 Copilot Podcast
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      description: A link to the source.
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: source-type
+    attributes:
+      label: Source type
+      options:
+        - Official Microsoft Blog / Docs
+        - Message Center / Roadmap
+        - YouTube Channel
+        - Microsoft Leader on LinkedIn
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it's relevant
+      description: What kind of M365 AI news does this source cover?
+      placeholder: e.g. Weekly demos of new Copilot Studio features
+    validations:
+      required: false
